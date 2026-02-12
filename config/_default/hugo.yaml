@@ -1,0 +1,8 @@
+baseURL: "/"
+summaryLength: 20
+defaultContentLanguage: de
+
+# services:
+#   googleAnalytics:
+#     id: G-MEASUREMENT_ID
+

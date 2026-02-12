@@ -1,0 +1,21 @@
+<section class="py-20 dark:bg-[#0f172af2]">
+        <div class="container">
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="relative">
+              <img
+                src="{{ .image | relURL }}"
+                alt="Trust and Security Shield"
+                class="rounded-lg shadow-lg w-full max-w-md mx-auto"
+              />
+            </div>
+            <div class="flex flex-col justify-center">
+              <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                {{ .title }}
+              </h2>
+              <p class="text-lg text-muted-foreground dark:text-[#94a3b8] mb-6">
+                {{ .text }}
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>

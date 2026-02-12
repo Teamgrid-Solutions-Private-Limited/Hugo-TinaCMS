@@ -1,0 +1,25 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>{{ .Site.Title }}</title>
+
+<meta name="description" content="{{ .Site.Params.description }}" />
+<meta name="keywords" content="{{ .Site.Params.keywords }}" />
+
+<meta property="og:title" content="{{ .Site.Title }}" />
+<meta property="og:description" content="{{ .Site.Params.description }}" />
+<meta property="og:image" content="{{ "/assets/img/logo.png" | relURL }}" />
+<meta property="og:url" content="{{ .Permalink }}" />
+
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="{{ .Site.Title }}" />
+<meta name="twitter:description" content="{{ .Site.Params.description }}" />
+
+<link rel="icon" type="image/png" sizes="32x32" href="{{ .Site.Params.logo | relURL }}" />
+<link rel="icon" type="image/png" sizes="16x16" href="{{ .Site.Params.logo | relURL }}" />
+
+<link rel="stylesheet" href="{{ "/assets/css/fontawesome.min.css" | relURL }}" />
+<link rel="stylesheet" href="{{ "/assets/css/output.css" | relURL }}" />
+
+<script src="{{ "/assets/js/flowbite.min.js" | relURL }}" defer></script>
+<script src="{{ "/assets/js/custom.js" | relURL }}" defer></script>

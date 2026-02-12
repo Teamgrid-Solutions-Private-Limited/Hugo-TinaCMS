@@ -1,0 +1,120 @@
+de:
+  languageName: Deutsch
+  weight: 10
+  title: Professionelle Landingpage-Vorlagen
+  params:
+    title: GetMyInvoices
+    plausible_domain: fintract.io
+    description: 'Professionelle Landingpage-Vorlagen für hohe Conversion-Raten, schnelle Ladezeiten und modernes Design. Ideal für Startups, Agenturen und Unternehmen.'
+    keywords: 'landing page templates, conversion optimization, web design, startups, agencies, businesses'
+    logo: /assets/img/getmyinvoices-icon_hu_f0b85334f463b2b7.webp
+    footer_description: 'Professionelle Landing Page Templates für moderne Unternehmen. Einfach, schnell und konversionsstark.'
+    copyright: © %YEAR% LandingHub. Made with
+    copyright_suffix: in Germany
+    powered_by: 'Building the future, one landing page at a time'
+    menus:
+      footer:
+        - title: Product
+          links:
+            - label: Features
+              url: /features/
+            - label: Prices
+              url: /prices/
+            - label: Testimonials
+              url: /testimonials/
+            - label: FAQ
+              url: /faq/
+        - title: Unternehmen
+          links:
+            - label: Über uns
+              url: /about/
+            - label: Karriere
+              url: /career/
+            - label: Blog
+              url: /blog/
+            - label: Kontakt
+              url: /contact/
+        - title: Rechtliches
+          links:
+            - label: Impressum
+              url: /imprint/
+            - label: Datenschutz
+              url: /privacy-policy/
+            - label: AGB
+              url: /terms-and-conditions/
+            - label: Cookies
+              url: /cookies/
+  menus:
+    main:
+      - name: Über uns
+        url: /#about
+        weight: 10
+      - name: Features
+        url: /#features
+        weight: 20
+      - name: Preise
+        url: /#prices
+        weight: 30
+      - name: Kontakt
+        url: /#contact
+        weight: 40
+en:
+  languageName: English
+  weight: 20
+  title: Professional Landing Page Templates
+  params:
+    title: GetMyInvoices
+    plausible_domain: fintract.io
+    description: 'Professional landing page templates designed for high conversions, fast performance, and modern design. Perfect for startups, agencies, and businesses.'
+    keywords: 'landing page templates, conversion optimization, web design, startups, agencies, businesses'
+    logo: /assets/img/getmyinvoices-icon_hu_f0b85334f463b2b7.webp
+    footer_description: 'Professional landing page templates for modern businesses. Simple, fast, and high-converting.'
+    copyright: © %YEAR% LandingHub. Made with
+    copyright_suffix: in Germany
+    powered_by: 'Building the future, one landing page at a time'
+    menus:
+      footer:
+        - title: Product
+          links:
+            - label: Features
+              url: /features/
+            - label: Prices
+              url: /prices/
+            - label: Testimonials
+              url: /testimonials/
+            - label: FAQ
+              url: /faq/
+        - title: Company
+          links:
+            - label: About Us
+              url: /about/
+            - label: Career
+              url: /career/
+            - label: Blog
+              url: /blog/
+            - label: Contact
+              url: /contact/
+        - title: Legal
+          links:
+            - label: Imprint
+              url: /imprint/
+            - label: Privacy Policy
+              url: /privacy-policy/
+            - label: Terms & Conditions
+              url: /terms-and-conditions/
+            - label: Cookies
+              url: /cookies/
+  menus:
+    main:
+      - name: About Us
+        url: /#about
+        weight: 10
+      - name: Features
+        url: /#features
+        weight: 20
+      - name: Prices
+        url: /#prices
+        weight: 30
+      - name: Contact
+        url: /#contact
+        weight: 40
