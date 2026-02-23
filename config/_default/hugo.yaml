@@ -1,6 +1,7 @@
 baseURL: "/"
 summaryLength: 20
 defaultContentLanguage: de
+publishDir: dist
 
 # services:
 #   googleAnalytics:

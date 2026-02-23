@@ -1,39 +1,22 @@
-<section
-  class="py-20 md:py-32 overflow-hidden bg-[#e8f4fc] dark:bg-[#152840]"
->
+<section class="py-20 md:py-32 overflow-hidden bg-[#e8f4fc] dark:bg-[#152840]">
   <div class="container relative z-10">
     <div class="max-w-4xl mx-auto text-center">
-
       {{ if .title }}
       <h1
-        class="text-4xl md:text-6xl font-bold mb-6
-        bg-gradient-to-r from-foreground dark:from-[#f8fafc]
-        to-foreground/70 dark:to-[#f8fafc]/70
-        bg-clip-text text-transparent"
+        class="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-foreground dark:from-[#f8fafc] to-foreground/70 dark:to-[#f8fafc]/70 bg-clip-text text-transparent"
       >
         {{ .title | safeHTML }}
       </h1>
-      {{ end }}
-
-      {{ if .subtitle }}
+      {{ end }} {{ if .subtitle }}
       <p
-        class="text-xl md:text-2xl text-muted-foreground dark:text-[#94a3b8]
-        mb-8 max-w-2xl mx-auto"
+        class="text-xl md:text-2xl text-muted-foreground dark:text-[#94a3b8] mb-8 max-w-2xl mx-auto"
       >
         {{ .subtitle }}
       </p>
-      {{ end }}
-
-      {{ if .button }}
+      {{ end }} {{ if .button }}
       <a
         href="{{ .button.link }}"
-        class="inline-flex items-center justify-center whitespace-nowrap
-        text-sm font-medium ring-offset-white transition-all
-        dark:text-[#030711] text-[#fafafa]
-        relative hover:shadow-slyblue
-        dark:bg-[linear-gradient(135deg,_hsl(195,75%,75%),_hsl(210,70%,65%))]
-        bg-[linear-gradient(135deg,_hsl(195_85%_65%),_hsl(210_70%_55%))]
-        shadow-md hover:shadow-lg h-11 rounded-md px-8 gap-2"
+        class="inline-flex items-center justify-center whitespace-nowrap text-sm font-medium ring-offset-white transition-all dark:text-[#030711] text-[#fafafa] relative hover:shadow-slyblue dark:bg-[linear-gradient(135deg,_hsl(195,75%,75%),_hsl(210,70%,65%))] bg-[linear-gradient(135deg,_hsl(195_85%_65%),_hsl(210_70%_55%))] shadow-md hover:shadow-lg h-11 rounded-md px-8 gap-2"
       >
         {{ .button.label }}
 
@@ -54,7 +37,6 @@
         </svg>
       </a>
       {{ end }}
-
     </div>
   </div>
 </section>
