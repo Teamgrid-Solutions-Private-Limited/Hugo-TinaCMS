@@ -3,6 +3,7 @@ title: ''
 description: ''
 blocks:
   - title: Revolutioniere Dein Business mit unserer Lösung
+  - title: Revolutioniere Dein Business mit unserer Lösung
     subtitle: Die führende Plattform für moderne Unternehmen. Starte noch heute und erlebe den Unterschied.
     button:
       label: Jetzt starten
@@ -41,6 +42,8 @@ blocks:
     image: assets/img/trust-handshake-CBy5jw7U.jpg
     _template: partnership
   - title: Das sagen unsere Kunden
+    _template: partnership
+  - title: Das sagen unsere Kunden
     items:
       - name: Anna Schmidt
         role: 'CEO, TechStart GmbH'
@@ -54,6 +57,8 @@ blocks:
         role: 'Gründerin, StartupLab'
         text: Vom ersten Tag an beeindruckt. Die Plattform übertrifft alle Erwartungen.
         image: assets/img/testimonial-sarah-BQIZyFYR.jpg
+    _template: testimonials
+  - title: Bereit durchzustarten?
     _template: testimonials
   - title: Bereit durchzustarten?
     subtitle: Schließe dich tausenden erfolgreichen Unternehmen an und erlebe die Zukunft.
