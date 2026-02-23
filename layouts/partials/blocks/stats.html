@@ -1,18 +1,18 @@
-    <section
-        class="py-16 border-y dark:border-y-[#1e293b] dark:bg-[#111f33] bg-[#fafeff]"
-      >
-        <div class="container">
-          <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {{ range .items }}
-            <div class="text-center">
-              <div class="text-4xl md:text-5xl font-bold text-[#4fb5ea] mb-2">
-               {{ .value }}
-              </div>
-              <div class="text-muted-foreground dark:text-[#94a3b8]">
-                {{ .label }}
-              </div>
-            </div>
-            {{ end }}
-          </div>
+<section
+  class="py-16 border-y dark:border-y-[#1e293b] dark:bg-[#111f33] bg-[#fafeff]"
+>
+  <div class="container">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+      {{ range .items }}
+      <div class="text-center">
+        <div class="text-4xl md:text-5xl font-bold text-[#4fb5ea] mb-2">
+          {{ .value }}
         </div>
-      </section>
+        <div class="text-muted-foreground dark:text-[#94a3b8]">
+          {{ .label }}
+        </div>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>

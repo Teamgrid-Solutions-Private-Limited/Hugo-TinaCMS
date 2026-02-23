@@ -6,24 +6,22 @@
     <!-- Brand -->
     <div class="w-[178px]">
       <a href="{{ " /" | relURL }}" class="flex items-center gap-2">
-        <img src="{{ .Site.Params.logo | relURL }}" alt="{{ .Site.Params.title }}" width="32"
-          height="32" />
-        <span class="text-[20px] font-bold bg-clip-text text-transparent
-          dark:bg-[linear-gradient(135deg,_hsl(195,75%,75%),_hsl(210,70%,65%))]
-          bg-[linear-gradient(135deg,_hsl(195_85%_65%),_hsl(210_70%_55%))]">
+        <img src="{{ .Site.Params.logo | relURL }}" alt="{{ .Site.Params.title }}" width="32" height="32" />
+        <span
+          class="text-[20px] font-bold bg-clip-text text-transparent bg-button-light dark:bg-button-dark">
           {{ .Site.Params.title }}
         </span>
       </a>
     </div>
 
     <!-- Navigation -->
-<nav class="hidden md:flex items-center space-x-6">
-  {{ range .Site.Menus.main }}
-    <a href="{{ .URL | relURL }}" class="text-sm font-medium hover:text-primary">
-      {{ .Name }}
-    </a>
-  {{ end }}
-</nav>
+    <nav class="hidden md:flex items-center space-x-6">
+      {{ range .Site.Menus.main }}
+      <a href="{{ .URL | relURL }}" class="text-sm font-medium hover:text-primary">
+        {{ .Name }}
+      </a>
+      {{ end }}
+    </nav>
 
     <!-- Actions -->
     <div class="flex items-center gap-2">

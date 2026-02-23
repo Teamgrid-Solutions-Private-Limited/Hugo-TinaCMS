@@ -5,13 +5,13 @@ de:
   params:
     title: GetMyInvoices
     plausible_domain: fintract.io
-    description: 'Professionelle Landingpage-Vorlagen für hohe Conversion-Raten, schnelle Ladezeiten und modernes Design. Ideal für Startups, Agenturen und Unternehmen.'
-    keywords: 'landing page templates, conversion optimization, web design, startups, agencies, businesses'
+    description: "Professionelle Landingpage-Vorlagen für hohe Conversion-Raten, schnelle Ladezeiten und modernes Design. Ideal für Startups, Agenturen und Unternehmen."
+    keywords: "landing page templates, conversion optimization, web design, startups, agencies, businesses"
     logo: /assets/img/getmyinvoices-icon_hu_f0b85334f463b2b7.webp
-    footer_description: 'Professionelle Landing Page Templates für moderne Unternehmen. Einfach, schnell und konversionsstark.'
+    footer_description: "Professionelle Landing Page Templates für moderne Unternehmen. Einfach, schnell und konversionsstark."
     copyright: © %YEAR% LandingHub. Made with
     copyright_suffix: in Germany
-    powered_by: 'Building the future, one landing page at a time'
+    powered_by: "Building the future, one landing page at a time"
     menus:
       footer:
         - title: Product
@@ -65,13 +65,13 @@ en:
   params:
     title: GetMyInvoices
     plausible_domain: fintract.io
-    description: 'Professional landing page templates designed for high conversions, fast performance, and modern design. Perfect for startups, agencies, and businesses.'
-    keywords: 'landing page templates, conversion optimization, web design, startups, agencies, businesses'
+    description: "Professional landing page templates designed for high conversions, fast performance, and modern design. Perfect for startups, agencies, and businesses."
+    keywords: "landing page templates, conversion optimization, web design, startups, agencies, businesses"
     logo: /assets/img/getmyinvoices-icon_hu_f0b85334f463b2b7.webp
-    footer_description: 'Professional landing page templates for modern businesses. Simple, fast, and high-converting.'
+    footer_description: "Professional landing page templates for modern businesses. Simple, fast, and high-converting."
     copyright: © %YEAR% LandingHub. Made with
     copyright_suffix: in Germany
-    powered_by: 'Building the future, one landing page at a time'
+    powered_by: "Building the future, one landing page at a time"
     menus:
       footer:
         - title: Product

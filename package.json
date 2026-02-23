@@ -5,7 +5,10 @@
   "main": "index.js",
   "scripts": {
     "dev": "tinacms dev -c \"hugo server -D\"",
-    "build": "tinacms build && hugo --minify"
+    "build": "npm run build:css && hugo --minify && npm run prettier",
+    "build:css": "npx tailwindcss -i ./assets/css/input.css -o ./static/assets/css/output.css --minify",
+    "watch:css": "npx tailwindcss -i ./assets/css/input.css -o ./static/assets/css/output.css --watch",
+    "prettier": "prettier --write ."
   },
   "keywords": [],
   "author": "",
@@ -16,6 +19,10 @@
   },
   "devDependencies": {
     "@tinacms/cli": "^2.1.5",
-    "@types/node": "^25.2.0"
+    "@types/node": "^25.2.0",
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "prettier": "^3.8.1",
+    "tailwindcss": "^3.4.4"
   }
 }

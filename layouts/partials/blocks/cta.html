@@ -1,37 +1,33 @@
 <section class="py-20 bg-gradient-to-r from-primary to-accent text-white">
-        <div class="container">
-          <div class="max-w-3xl mx-auto text-center">
-            <h2 class="text-3xl md:text-4xl font-bold mb-4">
-              {{ .title }}
-            </h2>
-            <p class="text-xl mb-8 text-white/90">
-              {{ .subtitle }}
-            </p>
-            <div class="flex flex-col sm:flex-row gap-4 justify-center">
-              <button
-                class="inline-flex items-center justify-center whitespace-nowrap text-sm font-medium ring-offset-background transition-all disabled:pointer-events-none disabled:opacity-50 bg-white/90 dark:bg-[#1f2d40] text-black dark:text-white hover:from-[#f1f5f9]/80 hover:to-[#f1f5f9e6]/70 dark:hover:from-[#1e293b]/80 dark:hover:to-[#1e293be6]/70 shadow-sm h-11 rounded-md px-8 gap-2"
-              >
-                {{ .primary_button.label }}<svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  class="lucide lucide-arrow-right h-4 w-4"
-                >
-                  <path d="M5 12h14"></path>
-                  <path d="m12 5 7 7-7 7"></path>
-                </svg></button
-              ><button
-                class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-all disabled:pointer-events-none disabled:opacity-50 border bg-white dark:bg-[#0f1729] h-11 rounded-md px-8 border-white text-black dark:text-white dark:hover:bg-white hover:bg-white hover:text-[#4fb5ea] dark:hover:text-[#4fb5ea]"
-              >
-                {{ .secondary_button.label }}
-              </button>
-            </div>
-          </div>
-        </div>
-      </section>
+  <div class="container">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">{{ .title }}</h2>
+      <p class="text-xl mb-8 text-white/90">{{ .subtitle }}</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <button
+          class="inline-flex items-center justify-center whitespace-nowrap text-sm font-medium ring-offset-background transition-all disabled:pointer-events-none disabled:opacity-50 bg-white/90 dark:bg-[#1f2d40] text-black dark:text-white hover:from-[#f1f5f9]/80 hover:to-[#f1f5f9e6]/70 dark:hover:from-[#1e293b]/80 dark:hover:to-[#1e293be6]/70 shadow-sm h-11 rounded-md px-8 gap-2"
+        >
+          {{ .primary_button.label }}<svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-arrow-right h-4 w-4"
+          >
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg></button
+        ><button
+          class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-all disabled:pointer-events-none disabled:opacity-50 border bg-white dark:bg-[#0f1729] h-11 rounded-md px-8 border-white text-black dark:text-white dark:hover:bg-white hover:bg-white hover:text-[#4fb5ea] dark:hover:text-[#4fb5ea]"
+        >
+          {{ .secondary_button.label }}
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

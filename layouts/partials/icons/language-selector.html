@@ -1,30 +1,29 @@
-{{ $currentLanguage := .Language }}
-{{ range site.Home.Translations }}
-  <!--language-->
-  <a
-    href="{{ .Permalink }}"
-    class="hover:bg-custom-teal mr-0 flex h-[40px] cursor-pointer items-center justify-center rounded-lg px-4 text-[14px] text-[#1a1a1a] transition hover:text-black md:mr-1 dark:text-white"
-    aria-label="{{ .Language.LanguageName }}"
-  >
-    <div class="mr-2 h-[16px] w-[16px]">
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        width="24"
-        height="24"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        class="lucide lucide-globe h-4 w-4"
-      >
-        <circle cx="12" cy="12" r="10"></circle>
-        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
-        <path d="M2 12h20"></path>
-      </svg>
-    </div>
-    {{ upper .Language.LanguageCode }}
-  </a>
-  <!--language-->
+{{ $currentLanguage := .Language }} {{ range site.Home.Translations }}
+<!--language-->
+<a
+  href="{{ .Permalink }}"
+  class="hover:bg-accent mr-0 flex h-[40px] cursor-pointer items-center justify-center rounded-lg px-4 text-[14px] text-[#1a1a1a] transition hover:text-white md:mr-1 dark:text-white"
+  aria-label="{{ .Language.LanguageName }}"
+>
+  <div class="mr-2 h-[16px] w-[16px]">
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      class="lucide lucide-globe h-4 w-4"
+    >
+      <circle cx="12" cy="12" r="10"></circle>
+      <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+      <path d="M2 12h20"></path>
+    </svg>
+  </div>
+  {{ upper .Language.LanguageCode }}
+</a>
+<!--language-->
 {{ end }}
